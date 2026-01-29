@@ -1,0 +1,26 @@
+{
+  "name": "ejs-temp",
+  "version": "1.0.0",
+  "main": "app.js",
+  "scripts": {
+    "start": "nodemon app.js",
+    "dev": "nodemon app.js"
+  },
+  "dependencies": {
+    "ejs": "^3.1.9",
+    "express": "^4.18.2",
+    "nodemon": "^3.1.11"
+  },
+  "description": "",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/enshikuku/node-ejs-temp.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/enshikuku/node-ejs-temp/issues"
+  },
+  "homepage": "https://github.com/enshikuku/node-ejs-temp#readme"
+}
